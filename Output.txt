@@ -1,55 +1,70 @@
-## **Plant Disease Detection Using CNN – Training Output**
 
-**Dataset Information**
+PLANT DISEASE DETECTION USING CNN
+================================
 
-- Total Images: 87,867
-- Number of Classes: 38
-- Training Images: 70,295
-- Validation Images: 17,572
-- Image Size: 224 × 224 × 3
+1. DATASET INFORMATION
+----------------------
+Total Images          : 87,867
+Number of Classes     : 38
+Training Images       : 70,295
+Validation Images     : 17,572
+Image Dimensions      : 224 x 224 x 3
 
-**Model Architecture**
 
-- Model: Custom Convolutional Neural Network (CNN)
-- Total Parameters: 465,414
-- Trainable Parameters: 464,454
-- Optimizer: Adam
-- Loss Function: Categorical Crossentropy
-- Epochs: 5
+2. MODEL ARCHITECTURE
+---------------------
+Model                 : Custom Convolutional Neural Network (CNN)
+Total Parameters      : 465,414
+Trainable Parameters  : 464,454
+Optimizer             : Adam
+Loss Function         : Categorical Crossentropy
+Number of Epochs      : 5
 
-### **Training Results**
 
-| Epoch | Training Accuracy | Validation Accuracy |
-| ----- | ----------------- | ------------------- |
-| 1     | 66.30%            | 68.08%              |
-| 2     | 85.70%            | 62.77%              |
-| 3     | 89.97%            | 56.04%              |
-| 4     | 94.86%            | 85.34%              |
-| 5     | 95.45%            | 89.19%              |
+3. TRAINING RESULTS
+-------------------
+Epoch 1:
+Training Accuracy     : 66.30%
+Validation Accuracy   : 68.08%
 
-### **Final Model Performance**
+Epoch 2:
+Training Accuracy     : 85.70%
+Validation Accuracy   : 62.77%
 
-# **95.45%**
+Epoch 3:
+Training Accuracy     : 89.97%
+Validation Accuracy   : 56.04%
 
-Training Accuracy
+Epoch 4:
+Training Accuracy     : 94.86%
+Validation Accuracy   : 85.34%
 
-# **89.19%**
+Epoch 5:
+Training Accuracy     : 95.45%
+Validation Accuracy   : 89.19%
 
-Validation Accuracy
 
-# **0.3461**
+4. FINAL MODEL PERFORMANCE
+--------------------------
+Training Accuracy     : 95.45%
+Validation Accuracy   : 89.19%
+Validation Loss       : 0.3461
+Disease Classes       : 38
 
-Validation Loss
 
-# **38**
+5. SAMPLE PREDICTION
+--------------------
+Actual Class          : Grape - Healthy
+Predicted Class       : Grape - Healthy
+Prediction Confidence: 89.22%
+Prediction Result     : Correct Prediction
 
-Disease Classes
 
-### **Prediction Result**
+6. CONCLUSION
+-------------
+The custom CNN model achieved 95.45% training accuracy and
+89.19% validation accuracy across 38 plant disease classes
+after 5 training epochs.
 
-- Actual Class: Grape – Healthy
-- Predicted Class: Grape – Healthy
-- Prediction Confidence: 89.22%
-- Result: Correct Prediction
-
-**Conclusion:** The CNN model successfully classified plant diseases across 38 classes, achieving 95.45% training accuracy and 89.19% validation accuracy after 5 epochs.
+The model successfully identified a healthy grape leaf
+with a prediction confidence of 89.22%.
